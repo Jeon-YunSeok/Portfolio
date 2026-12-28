@@ -243,6 +243,10 @@ input, select, textarea {
 		margin-bottom: 0;
 	}
 
+	.project-figure .box.alt {
+		margin-bottom: 0;
+	}
+
 	.project-figure figcaption {
 		margin-top: 5px;
 		text-align: center;
