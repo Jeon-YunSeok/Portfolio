@@ -6,7 +6,7 @@
 -->
 <html>
 	<head>
-		<title>Right Sidebar - Landed by HTML5 UP</title>
+		<title>전윤석 | 개발자 포트폴리오</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
@@ -17,10 +17,9 @@
 
 			<!-- Header -->
 				<header id="header">
-					<h1 id="logo"><a href="index.html">Landed</a></h1>
+					<h1 id="logo"><a href="index.html">Home</a></h1>
 					<nav id="nav">
 						<ul>
-							<li><a href="index.html">Home</a></li>
 							<li>
 								<a href="#">Projects</a>
 								<ul>
@@ -37,41 +36,9 @@
 					<div class="container">
 						<header class="major">
 							<h2>VR 아바타와 동일한 동작 수행에 대한 사용자 경험 연구</h2>
-							<p>Ipsum dolor feugiat aliquam tempus sed magna lorem consequat accumsan</p>
+							<p>가상현실 환경에서 사용자의 신체 움직임을 아바타의 행동으로 변환하고, 조작 방식에 따른 사용자 경험의 차이를 비교하기 위한 시스템 개발</p>
 						</header>
 						<div class="row gtr-150">
-							<div class="col-8 col-12-medium">
-
-								<!-- Content -->
-									<section id="content">
-										<a href="#" class="image fit"><img src="images/pic06.jpg" alt="" /></a>
-										<h3>프로젝트 개요</h3>
-										<p>소속 | 연세대학교 컴퓨터과학과 소속 팀 AVATAR</p>
-										<p>개발인원 | 4명</p>
-										<p>담당 역할 | VR 입력 처리 및 아바타 제어 시스템 설계·구현, 캐릭터 이동 및 애니메이션 제어, 실험 환경 구축</p>
-										<p>개발기간 | 2025.03 - 2025.06</p>
-										<h3>개발 환경</h3>
-										<p>개발 툴</p>
-										<ul>
-											<li>Unity 6000.0.27f1</li>
-											<li>Visual Studio 2022</li>
-											<li>SteamVR</li>
-											<li>Github</li>
-										</ul>
-										<p>사용 언어</p>
-										<ul>
-											<li>C#</li>
-										</ul>
-										<p>사용 기술</p>
-										<ul>
-											<li>HTC Vive</li>
-											<li>SteamVR SDK</li>
-											<li>ResNet-18</li>
-											<li>CNN</li>
-										</ul>
-									</section>
-
-							</div>
 							<div class="col-4 col-12-medium">
 
 								<!-- Sidebar -->
@@ -83,6 +50,131 @@
 												</ul>
 											</footer>
 										</section>
+									</section>
+
+							</div>
+							<div class="col-8 col-12-medium">
+
+								<!-- Content -->
+									<section id="content">
+										<h3>프로젝트 개요</h3>
+										<p><strong>소속 | </strong>연세대학교 컴퓨터과학과 소속 팀 AVATAR</p>
+										<p><strong>개발인원 | </strong>4명</p>
+										<p><strong>담당 역할 | </strong>VR 입력 처리 및 아바타 제어 시스템 설계·구현, 캐릭터 이동 및 애니메이션 제어, 실험 환경 구축</p>
+										<p><strong>개발기간 | </strong>2025.03 - 2025.06</p>
+										<hr>
+											<h3>개발 환경</h3>
+											<div class="box alt">
+												<div class="row gtr-50">
+													<section class="col-4 col-12-xsmall">
+														<h4>개발 툴</h4>
+														<ul>
+															<li>Unity 6000.0.27f1</li>
+															<li>Visual Studio 2022</li>
+															<li>SteamVR</li>
+															<li>Github</li>
+														</ul>
+													</section>
+													<section class="col-4 col-12-xsmall">
+														<h4>사용 언어</h4>
+														<ul>
+															<li>C#</li>
+														</ul>
+													</section>
+													<section class="col-4 col-12-xsmall">
+														<h4>사용 기술</h4>
+														<ul>
+															<li>HTC Vive</li>
+															<li>SteamVR SDK</li>
+															<li>CharacterController</li>
+															<li>Animator, Transform, Physics</li>
+														</ul>
+													</section>
+												</div>
+											</div>
+										</hr>
+										<hr>
+											<h3>핵심 구현</h3>
+											<div class="table-wrapper">
+												<table>
+													<thead>
+														<tr>
+															<th>조작 방식</th>
+															<th>입력</th>
+															<th>행동 처리</th>
+														</tr>
+													</thead>
+													<tbody>
+														<tr>
+															<td>Controller</td>
+															<td>버튼, 트랙패드</td>
+															<td>명시적 입력으로 행동 결정</td>
+														</tr>
+														<tr>
+															<td>Half-body</td>
+															<td>HMD, 컨트롤러</td>
+															<td>상체 움직임 반영</td>
+														</tr>
+														<tr>
+															<td>Full-body</td>
+															<td>HMD, 컨트롤러, 발목 트래커</td>
+															<td>전신 움직임 반영</td>
+														</tr>
+													</tbody>
+												</table>
+											</div>
+											<p>세 가지 입력 방식에서 걷기, 달리기, 점프, 앉기, 네발 기기라는 동일한 행동을 수행할 수 있도록 구성했습니다.</p>
+											<dl>
+												<dt><strong>SteamVR SDK · Input Mapping</strong></dt>
+												<dd>VR 장비를 인식하고 버튼, 트랙패드 및 신체 움직임에 따른 행동 입력 조건을 처리했습니다.</dd>
+												<dt><strong>Transform · CameraRig</strong></dt>
+												<dd>HMD와 컨트롤러의 위치 정보를 아바타의 머리 및 손 위치와 정렬했습니다.</dd>
+												<dt><strong>CharacterController · Animator</strong></dt>
+												<dd>이동 동작과 애니메이션 상태를 연결하고 자세 변화에 따른 충돌 영역 조정 및 지면 감지를 다뤘습니다.</dd>
+											</dl>
+											<figure><span class="image fit"><img src="images/vr-input-mapping.jpeg" alt="SteamVR 컨트롤러 액션 매핑 화면과 실제 VR 테스트" loading="lazy"></span><p><small>[그림1] Input Mapping 및 동작 테스트</small></p></figure>
+										</hr>
+										<hr>
+											<h3>시스템 구조</h3>
+											<ol>
+												<li>VR 입력: HMD · Controller · Tracker</li>
+												<li>SteamVR 입력 처리: 장비별 입력 및 조작 방식 판단</li>
+												<li>캐릭터 제어 로직: 입력 조건 및 행동 상태 전환</li>
+												<li>
+													<strong>공통 처리 모듈</strong>
+													<ul>
+														<li>아바타 정렬: Transform</li>
+														<li>이동 및 충돌: CharacterController</li>
+														<li>애니메이션: Animator</li>
+													</ul>
+												</li>
+												<li>아바타 행동: Walk · Run · Jump · Crouch · Crawl</li>
+											</ol>
+										</hr>
+										<hr>
+											<h3>기술적 문제 해결</h3>
+											<div class="box">
+												<h4>HMD와 아바타의 위치 불일치</h4>
+												<p><strong>문제 | </strong> VR 장비와 가상 신체의 위치가 어긋나면서 움직임이 일치하지 않았습니다.</p>
+												<p><strong>접근 | </strong> CameraRig 기준 좌표와 아바타의 Transform 사이 관계를 점검하고, 위치 정렬 로직을 구성했습니다.</p>
+											</div>
+											<div class="box">
+												<h4>복합 기능 간 의존성</h4>
+												<p><strong>문제 | </strong> 입력 처리, 이동, 애니메이션 및 충돌 처리의 변경이 다른 기능이나 실험 조건에 영향을 주었습니다.</p>
+												<p><strong>접근 | </strong> 기능을 개별 단위로 나누어 동작을 검증하고 실험에 미치는 영향이 큰 요소부터 안정화한 뒤 단계적으로 통합했습니다.</p>
+											</div>
+										</hr>
+										<hr>
+											<h3>구현 결과 및 사용자 검증</h3>
+											<p>팀은 두 단계의 파일럿 테스트를 각각 7명의 참가자를 대상으로 진행했습니다. </br>Study 1은 개별 동작 비교, Study 2는 장애물 통과 콘텐츠에서 연속 동작 비교를 목표로 했습니다. </br>Study 2에서는 동작별 선호 조작 방식을 조합한 Custom 방식도 평가했습니다.</p>
+											<figure><span class="image fit"><img src="images/vr-study-flow.png" alt="Study 1 실험 절차 플로우차트" loading="lazy"></span><p><small>[그림2] Study 1 진행 과정</small></p></figure>
+											<ul>
+												<li>Study 1: 조작 방식별 피로도 차이(p &lt; .001), 동작별 VR 멀미 차이(p &lt; .05)가 보고되었습니다.</li>
+												<li>Study 2: Controller 방식이 Full-body 방식보다 낮은 피로도를 나타냈습니다(p &lt; .001).</li>
+												<li>Custom 방식은 낮은 피로도와 양호한 몰입감의 조합 가능성을 시사했지만, 소규모 파일럿 결과이므로 일반화에는 한계가 있습니다.</li>
+											</ul>
+											<figure><span class="image fit"><img src="images/vr-study2-results.png" alt="Study 2 조작 방식별 사용자 경험 비교 그래프" loading="lazy"></span><p><small>[그림3] Study 2 조작 방식별 사용자 경험 비교</small></p></figure>
+										</hr>
 									</section>
 
 							</div>

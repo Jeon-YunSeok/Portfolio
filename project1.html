@@ -6,7 +6,7 @@
 -->
 <html>
 	<head>
-		<title>Left Sidebar - Landed by HTML5 UP</title>
+		<title>전윤석 | 개발자 포트폴리오</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
@@ -17,10 +17,9 @@
 
 			<!-- Header -->
 				<header id="header">
-					<h1 id="logo"><a href="index.html">Landed</a></h1>
+					<h1 id="logo"><a href="index.html">Home</a></h1>
 					<nav id="nav">
 						<ul>
-							<li><a href="index.html">Home</a></li>
 							<li>
 								<a href="#">Projects</a>
 								<ul>
@@ -60,29 +59,166 @@
 
 								<!-- Content -->
 									<section id="content">
-										<a href="#" class="image fit"><img src="images/pic05.jpg" alt="" /></a>
 										<h3>프로젝트 개요</h3>
-										<p>소속 | 연세대학교 인공지능 학회 DAY 소속 팀 ToNight</p>
-										<p>개발인원 | 3명</p>
-										<p>담당 역할 | 실험 설계, 모델 학습 조건 비교, 이미지 전처리 개선 및 결과 분석</p>
-										<p>개발기간 | 2024.04 - 2024.06</p>
-										<h3>개발 환경</h3>
-										<p>개발 툴</p>
-										<ul>
-											<li>Visual Studio Code</li>
-											<li>GitHub</li>
-										</ul>
-										<p>사용 언어</p>
-										<ul>
-											<li>Python</li>
-										</ul>
-										<p>사용 기술</p>
-										<ul>
-											<li>PyTorch</li>
-											<li>OpenCV</li>
-											<li>ResNet-18</li>
-											<li>CNN</li>
-										</ul>
+										<p><strong>소속 | </strong>연세대학교 인공지능 학회 DAY 소속 팀 ToNight</p>
+										<p><strong>개발인원 | </strong>3명</p>
+										<p><strong>담당 역할 | </strong>실험 설계, 모델 학습 조건 비교, 이미지 전처리 개선 및 결과 분석</p>
+										<p><strong>개발기간 | </strong>2024.04 - 2024.06</p>
+										<hr>
+											<h3>개발 환경</h3>
+											<div class="box alt">
+												<div class="row gtr-50">
+													<section class="col-4 col-12-xsmall">
+														<h4>개발툴</h4>
+														<ul>
+															<li>VS Code</li>
+															<li>GitHub</li>
+														</ul>
+													</section>
+													<section class="col-4 col-12-xsmall">
+														<h4>사용 언어</h4>
+														<ul>
+															<li>Python</li>
+														</ul>
+													</section>
+													<section class="col-4 col-12-xsmall">
+														<h4>사용 기술</h4>
+														<ul>
+															<li>PyTorch</li>
+															<li>OpenCV</li>
+															<li>ResNet-18</li>
+															<li>CNN</li>
+														</ul>
+													</section>
+												</div>
+											</div>
+										</hr>
+										<hr>
+											<h3>모델 학습 및 평가</h3>
+											<ol>
+												<li>CAPTCHA 이미지 데이터: Train / Validation / Test 분리</li>
+												<li>이미지 전처리 및 데이터 증강</li>
+												<li>ResNet-18 기반 모델: Cross Entropy Loss · Adam</li>
+												<li>예측 결과 시각화 및 Accuracy 비교</li>
+											</ol>
+											<p>ResNet-18을 중심으로 Epoch, Learning Rate, Batch Size를 비교한 6개 실험을 수행했습니다.</br>
+											ViT도 비교 대상으로 시도했으나 사용한 데이터 조건에서는 인식에 실패했습니다.</br>
+											이후 입력 전처리 및 증강 방식 비교에 집중했습니다.</p>
+										</hr>
+										<hr>
+											<h3>이미지 전처리 개선</h3>
+											<div class="box alt">
+												<div class="row gtr-50">
+													<section class="col-4 col-12-xsmall">
+														<h4>85.05%</h4>
+														<p>패딩 적용 전</p>
+													</section>
+													<section class="col-4 col-12-xsmall">
+														<h4>87.85%</h4>
+														<p>패딩 적용 후</p>
+													</section>
+													<section class="col-4 col-12-xsmall">
+														<h4>+2.80%p</h4>
+														<p>증가폭</p>
+													</section>
+												</div>
+											</div>
+											<p>예측 결과의 시각화 과정에서 이미지가 원본보다 확대되는 현상을 발견했습니다. 입력 이미지의 형태 변화가 문자 인식 성능에 영향을 줄 수 있다고 판단하고, 패딩을 활용해 입력 크기를 고정하는 방식으로 개선했습니다.</p>
+											<figure>
+												<div class="box alt">
+													<div class="row gtr-50 gtr-uniform">
+														<div class="col-4 col-12-xsmall">
+															<span class="image fit">
+																<img src="images/captcha-before-1.png" alt="패딩 적용 이전 예측 결과 1" loading="lazy">
+															</span>
+														</div>
+														<div class="col-4 col-12-xsmall">
+															<span class="image fit">
+																<img src="images/captcha-before-2.png" alt="패딩 적용 이전 예측 결과 2" loading="lazy">
+															</span>
+														</div>
+														<div class="col-4 col-12-xsmall">
+															<span class="image fit">
+																<img src="images/captcha-before-3.png" alt="패딩 적용 이전 예측 결과 3" loading="lazy">
+															</span>
+														</div>
+													</div>
+												</div>
+												<p>
+													<small>[그림1] 전처리 개선 전 예측 결과</small>
+												</p>
+											</figure>
+										</hr>
+										<hr>
+											<h3>데이터 증강 실험</h3>
+											<p>회전, 색상 변형, Box Filtering, 원근 왜곡 및 모든 증강 기법을 적용한 조건의 성능을 비교했습니다.</p>
+												<div class="table-wrapper">
+													<table>
+														<thead>
+															<tr>
+																<th>실험 조건</th>
+																<th>Accuracy</th>
+															</tr>
+														</thead>
+														<tbody>
+															<tr>
+																<td>Color Change 적용 모델</td>
+																<td>89.72%</td>
+															</tr>
+															<tr>
+																<td>Padding 적용 모델</td>
+																<td>87.85%</td>
+															</tr>
+															<tr>
+																<td>Box Filtering 적용 모델</td>
+																<td>81.31%</td>
+															</tr>
+															<tr>
+																<td>Rotation 적용 모델</td>
+																<td>72.90%</td>																</tr>
+															<tr>
+																<td>Perspective Distortion 적용 모델</td>
+																<td>66.36%</td>
+															</tr>
+															<tr>
+																<td>All Augmentations 적용 모델</td>
+																<td>52.34%</td>
+															</tr>
+														</tbody>
+													</table>
+												</div>
+												<figure>
+													<div class="box alt">
+														<div class="row gtr-50 gtr-uniform">
+															<div class="col-4 col-12-xsmall">
+																<span class="image fit">
+																	<img src="images/captcha-color-1.png" alt="색상 변형 실험 예측 결과 1" loading="lazy">
+																</span>
+															</div>
+															<div class="col-4 col-12-xsmall">
+																<span class="image fit">
+																	<img src="images/captcha-color-2.png" alt="색상 변형 실험 예측 결과 2" loading="lazy">
+																</span>
+															</div>
+															<div class="col-4 col-12-xsmall">
+																<span class="image fit">
+																	<img src="images/captcha-color-3.png" alt="색상 변형 실험 예측 결과 3" loading="lazy">
+																</span>
+															</div>
+														</div>
+													</div>
+													<p>
+														<small>[그림2] Color Change 실험의 실제 예측 예시</small>
+													</p>
+												</figure>
+											<p>색상 변형 조건이 가장 높은 정확도를 기록했으며, 모든 증강을 함께 적용한 조건에서는 오히려 성능이 떨어졌습니다.</br>
+											데이터 특성에 적합한 전처리 방법을 선택하고, 각 변형의 영향을 실험 결과로 확인하는 과정이 중요함을 확인했습니다.</p>
+										</hr>
+										<hr>
+											<h3>회고 및 개선 방향</h3>
+											<p>모델의 종류를 변경하는 것만큼 입력 데이터와 전처리, 평가 조건의 일관성을 분석하는 과정이 중요하다는 점을 배웠습니다.</br>
+											향후에는 데이터 규모 확대, 가변 길이 문자 인식, 다양한 CAPTCHA 이미지에 대한 일반화 성능 검증을 진행할 수 있습니다.</p>
+										</hr>
 									</section>
 
 							</div>
